@@ -1,0 +1,53 @@
+# Builds the Android app and publishes it as a GitHub Release you can download on your phone.
+# Runs on every push to main, and on demand from the Actions tab ("Run workflow").
+name: Build APK
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Unit tests (parser, planner, macros, shopping list)
+        run: node --test tests/*.test.mjs
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Build signed APK
+        run: |
+          chmod +x gradlew
+          ./gradlew --no-daemon assembleRelease
+
+      - name: Name the APK
+        run: cp app/build/outputs/apk/release/app-release.apk TwoPlates.apk
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: TwoPlates-apk
+          path: TwoPlates.apk
+
+      - name: Publish as a release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: build-${{ github.run_number }}
+          name: Two Plates (build ${{ github.run_number }})
+          body: Download TwoPlates.apk below on your phone and open it to install or update.
+          files: TwoPlates.apk
+          make_latest: true
