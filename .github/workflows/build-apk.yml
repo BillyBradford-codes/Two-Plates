@@ -1,5 +1,6 @@
 # Builds the Android app and publishes it as a GitHub Release you can download on your phone.
 # Runs on every push to main, and on demand from the Actions tab ("Run workflow").
+# Works whether the app's files sit at the top of the repository or inside a folder.
 name: Build APK
 
 on:
@@ -16,12 +17,23 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Find the app folder
+        run: |
+          if [ -f gradlew ]; then W=./gradlew; else W=$(find . -name gradlew -not -path './.git/*' | head -n 1); fi
+          if [ -z "$W" ]; then echo "::error::No gradlew file in this repository. Upload everything inside the two-plates folder from the zip."; exit 1; fi
+          D=$(dirname "$W")
+          echo "APP_DIR=$D" >> "$GITHUB_ENV"
+          echo "App folder: $D"
+
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
 
       - name: Unit tests (parser, planner, macros, shopping list)
-        run: node --test tests/*.test.mjs
+        working-directory: ${{ env.APP_DIR }}
+        run: |
+          ls tests/*.test.mjs
+          node --test tests/*.test.mjs
 
       - uses: actions/setup-java@v4
         with:
@@ -31,12 +43,11 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
 
       - name: Build signed APK
+        working-directory: ${{ env.APP_DIR }}
         run: |
           chmod +x gradlew
           ./gradlew --no-daemon assembleRelease
-
-      - name: Name the APK
-        run: cp app/build/outputs/apk/release/app-release.apk TwoPlates.apk
+          cp app/build/outputs/apk/release/app-release.apk "$GITHUB_WORKSPACE/TwoPlates.apk"
 
       - uses: actions/upload-artifact@v4
         with:
