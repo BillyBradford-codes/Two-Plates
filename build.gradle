@@ -1,0 +1,4 @@
+// Top-level build file. The app has no library dependencies: only the Android Gradle Plugin.
+plugins {
+    id 'com.android.application' version '8.7.3' apply false
+}

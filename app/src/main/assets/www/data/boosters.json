@@ -1,0 +1,904 @@
+[
+ {
+  "id": "greek-yogurt",
+  "name": "Greek yogurt, plain nonfat",
+  "serving": "1 cup (227 g)",
+  "grams": 227,
+  "kind": "protein",
+  "kcal": 134,
+  "p": 23.1,
+  "c": 8.2,
+  "f": 0.9,
+  "usda": {
+   "ndb": "01256",
+   "desc": "Yogurt, Greek, plain, nonfat"
+  },
+  "vegetarian": true,
+  "vegan": false,
+  "pescatarian": true,
+  "glutenFree": true,
+  "dairyFree": false,
+  "allergens": [
+   "dairy"
+  ],
+  "defaultOn": true
+ },
+ {
+  "id": "cottage-cheese",
+  "name": "Cottage cheese, 1%",
+  "serving": "½ cup (113 g)",
+  "grams": 113,
+  "kind": "protein",
+  "kcal": 81,
+  "p": 14,
+  "c": 3.1,
+  "f": 1.2,
+  "usda": {
+   "ndb": "01016",
+   "desc": "Cheese, cottage, lowfat, 1% milkfat"
+  },
+  "vegetarian": true,
+  "vegan": false,
+  "pescatarian": true,
+  "glutenFree": true,
+  "dairyFree": false,
+  "allergens": [
+   "dairy"
+  ],
+  "defaultOn": true
+ },
+ {
+  "id": "whey",
+  "name": "Whey protein powder",
+  "serving": "1 scoop (30 g)",
+  "grams": 30,
+  "kind": "protein",
+  "kcal": 106,
+  "p": 23.4,
+  "c": 1.9,
+  "f": 0.5,
+  "usda": {
+   "ndb": "14066",
+   "desc": "Beverages, Protein powder whey based"
+  },
+  "vegetarian": true,
+  "vegan": false,
+  "pescatarian": true,
+  "glutenFree": true,
+  "dairyFree": false,
+  "allergens": [
+   "dairy"
+  ],
+  "defaultOn": false
+ },
+ {
+  "id": "egg-whites",
+  "name": "Egg whites",
+  "serving": "½ cup (122 g)",
+  "grams": 122,
+  "kind": "protein",
+  "kcal": 63,
+  "p": 13.3,
+  "c": 0.9,
+  "f": 0.2,
+  "usda": {
+   "ndb": "01124",
+   "desc": "Egg, white, raw, fresh"
+  },
+  "vegetarian": true,
+  "vegan": false,
+  "pescatarian": true,
+  "glutenFree": true,
+  "dairyFree": true,
+  "allergens": [
+   "eggs"
+  ],
+  "defaultOn": false
+ },
+ {
+  "id": "boiled-eggs",
+  "name": "Hard-boiled eggs",
+  "serving": "2 large (100 g)",
+  "grams": 100,
+  "kind": "protein",
+  "kcal": 155,
+  "p": 12.6,
+  "c": 1.1,
+  "f": 10.6,
+  "usda": {
+   "ndb": "01129",
+   "desc": "Egg, whole, cooked, hard-boiled"
+  },
+  "vegetarian": true,
+  "vegan": false,
+  "pescatarian": true,
+  "glutenFree": true,
+  "dairyFree": true,
+  "allergens": [
+   "eggs"
+  ],
+  "defaultOn": true
+ },
+ {
+  "id": "chicken-breast",
+  "name": "Grilled chicken breast",
+  "serving": "4 oz cooked (113 g)",
+  "grams": 113,
+  "kind": "protein",
+  "kcal": 171,
+  "p": 34.5,
+  "c": 0,
+  "f": 3.6,
+  "usda": {
+   "ndb": "05747",
+   "desc": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, cooked, grilled"
+  },
+  "vegetarian": false,
+  "vegan": false,
+  "pescatarian": false,
+  "glutenFree": true,
+  "dairyFree": true,
+  "allergens": [],
+  "defaultOn": true
+ },
+ {
+  "id": "tuna",
+  "name": "Tuna, canned in water",
+  "serving": "1 can drained (142 g)",
+  "grams": 142,
+  "kind": "protein",
+  "kcal": 122,
+  "p": 27.6,
+  "c": 0,
+  "f": 1.4,
+  "usda": {
+   "ndb": "15121",
+   "desc": "Fish, tuna, light, canned in water, drained solids"
+  },
+  "vegetarian": false,
+  "vegan": false,
+  "pescatarian": true,
+  "glutenFree": true,
+  "dairyFree": true,
+  "allergens": [
+   "fish"
+  ],
+  "defaultOn": true
+ },
+ {
+  "id": "turkey-slices",
+  "name": "Roast turkey breast",
+  "serving": "3 oz (85 g)",
+  "grams": 85,
+  "kind": "protein",
+  "kcal": 125,
+  "p": 25.6,
+  "c": 0,
+  "f": 1.8,
+  "usda": {
+   "ndb": "05220",
+   "desc": "Turkey, breast, from whole bird, meat only, roasted"
+  },
+  "vegetarian": false,
+  "vegan": false,
+  "pescatarian": false,
+  "glutenFree": true,
+  "dairyFree": true,
+  "allergens": [],
+  "defaultOn": false
+ },
+ {
+  "id": "jerky",
+  "name": "Beef jerky",
+  "serving": "1 oz (28 g)",
+  "grams": 28,
+  "kind": "protein",
+  "kcal": 115,
+  "p": 9.3,
+  "c": 3.1,
+  "f": 7.2,
+  "usda": {
+   "ndb": "19002",
+   "desc": "Snacks, beef jerky, chopped and formed"
+  },
+  "vegetarian": false,
+  "vegan": false,
+  "pescatarian": false,
+  "glutenFree": true,
+  "dairyFree": true,
+  "allergens": [
+   "soy"
+  ],
+  "defaultOn": false
+ },
+ {
+  "id": "string-cheese",
+  "name": "String cheese (part-skim mozzarella)",
+  "serving": "2 sticks (56 g)",
+  "grams": 56,
+  "kind": "protein",
+  "kcal": 142,
+  "p": 13.6,
+  "c": 1.6,
+  "f": 8.9,
+  "usda": {
+   "ndb": "01028",
+   "desc": "Cheese, mozzarella, part skim milk"
+  },
+  "vegetarian": true,
+  "vegan": false,
+  "pescatarian": true,
+  "glutenFree": true,
+  "dairyFree": false,
+  "allergens": [
+   "dairy"
+  ],
+  "defaultOn": true
+ },
+ {
+  "id": "edamame",
+  "name": "Edamame, shelled",
+  "serving": "1 cup (155 g)",
+  "grams": 155,
+  "kind": "protein",
+  "kcal": 188,
+  "p": 18.5,
+  "c": 13.8,
+  "f": 8.1,
+  "usda": {
+   "ndb": "11212",
+   "desc": "Edamame, frozen, prepared"
+  },
+  "vegetarian": true,
+  "vegan": true,
+  "pescatarian": true,
+  "glutenFree": true,
+  "dairyFree": true,
+  "allergens": [
+   "soy"
+  ],
+  "defaultOn": true
+ },
+ {
+  "id": "tofu",
+  "name": "Extra-firm tofu",
+  "serving": "½ block (200 g)",
+  "grams": 200,
+  "kind": "protein",
+  "kcal": 166,
+  "p": 20,
+  "c": 2.4,
+  "f": 10.5,
+  "usda": {
+   "ndb": "16159",
+   "desc": "Tofu, extra firm, prepared with nigari"
+  },
+  "vegetarian": true,
+  "vegan": true,
+  "pescatarian": true,
+  "glutenFree": true,
+  "dairyFree": true,
+  "allergens": [
+   "soy"
+  ],
+  "defaultOn": true
+ },
+ {
+  "id": "skim-milk",
+  "name": "Skim milk",
+  "serving": "1 cup (245 g)",
+  "grams": 245,
+  "kind": "mixed",
+  "kcal": 83,
+  "p": 8.3,
+  "c": 12.2,
+  "f": 0.2,
+  "usda": {
+   "ndb": "01085",
+   "desc": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)"
+  },
+  "vegetarian": true,
+  "vegan": false,
+  "pescatarian": true,
+  "glutenFree": true,
+  "dairyFree": false,
+  "allergens": [
+   "dairy"
+  ],
+  "defaultOn": true
+ },
+ {
+  "id": "oats",
+  "name": "Rolled oats (dry)",
+  "serving": "½ cup (40 g)",
+  "grams": 40,
+  "kind": "carb",
+  "kcal": 152,
+  "p": 5.3,
+  "c": 27.1,
+  "f": 2.6,
+  "usda": {
+   "ndb": "08120",
+   "desc": "Cereals, oats, regular and quick, not fortified, dry"
+  },
+  "vegetarian": true,
+  "vegan": true,
+  "pescatarian": true,
+  "glutenFree": true,
+  "dairyFree": true,
+  "allergens": [],
+  "defaultOn": true
+ },
+ {
+  "id": "white-rice",
+  "name": "White rice, cooked",
+  "serving": "1 cup (158 g)",
+  "grams": 158,
+  "kind": "carb",
+  "kcal": 205,
+  "p": 4.3,
+  "c": 44.5,
+  "f": 0.4,
+  "usda": {
+   "ndb": "20345",
+   "desc": "Rice, white, long-grain, regular, cooked, enriched, with salt"
+  },
+  "vegetarian": true,
+  "vegan": true,
+  "pescatarian": true,
+  "glutenFree": true,
+  "dairyFree": true,
+  "allergens": [],
+  "defaultOn": true
+ },
+ {
+  "id": "brown-rice",
+  "name": "Brown rice, cooked",
+  "serving": "1 cup (195 g)",
+  "grams": 195,
+  "kind": "carb",
+  "kcal": 240,
+  "p": 5.3,
+  "c": 49.9,
+  "f": 1.9,
+  "usda": {
+   "ndb": "20037",
+   "desc": "Rice, brown, long-grain, cooked"
+  },
+  "vegetarian": true,
+  "vegan": true,
+  "pescatarian": true,
+  "glutenFree": true,
+  "dairyFree": true,
+  "allergens": [],
+  "defaultOn": false
+ },
+ {
+  "id": "quinoa",
+  "name": "Quinoa, cooked",
+  "serving": "1 cup (185 g)",
+  "grams": 185,
+  "kind": "carb",
+  "kcal": 222,
+  "p": 8.1,
+  "c": 39.4,
+  "f": 3.6,
+  "usda": {
+   "ndb": "20137",
+   "desc": "Quinoa, cooked"
+  },
+  "vegetarian": true,
+  "vegan": true,
+  "pescatarian": true,
+  "glutenFree": true,
+  "dairyFree": true,
+  "allergens": [],
+  "defaultOn": false
+ },
+ {
+  "id": "wholewheat-bread",
+  "name": "Whole-wheat toast",
+  "serving": "2 slices (64 g)",
+  "grams": 64,
+  "kind": "carb",
+  "kcal": 161,
+  "p": 8,
+  "c": 27.3,
+  "f": 2.2,
+  "usda": {
+   "ndb": "18075",
+   "desc": "Bread, whole-wheat, commercially prepared"
+  },
+  "vegetarian": true,
+  "vegan": true,
+  "pescatarian": true,
+  "glutenFree": false,
+  "dairyFree": true,
+  "allergens": [
+   "gluten"
+  ],
+  "defaultOn": true
+ },
+ {
+  "id": "sweet-potato",
+  "name": "Baked sweet potato",
+  "serving": "1 medium (114 g)",
+  "grams": 114,
+  "kind": "carb",
+  "kcal": 103,
+  "p": 2.3,
+  "c": 23.6,
+  "f": 0.2,
+  "usda": {
+   "ndb": "11508",
+   "desc": "Sweet potato, cooked, baked in skin, flesh, without salt"
+  },
+  "vegetarian": true,
+  "vegan": true,
+  "pescatarian": true,
+  "glutenFree": true,
+  "dairyFree": true,
+  "allergens": [],
+  "defaultOn": false
+ },
+ {
+  "id": "banana",
+  "name": "Banana",
+  "serving": "1 medium (118 g)",
+  "grams": 118,
+  "kind": "carb",
+  "kcal": 105,
+  "p": 1.3,
+  "c": 27,
+  "f": 0.4,
+  "usda": {
+   "ndb": "09040",
+   "desc": "Bananas, raw"
+  },
+  "vegetarian": true,
+  "vegan": true,
+  "pescatarian": true,
+  "glutenFree": true,
+  "dairyFree": true,
+  "allergens": [],
+  "defaultOn": true
+ },
+ {
+  "id": "apple",
+  "name": "Apple",
+  "serving": "1 medium (182 g)",
+  "grams": 182,
+  "kind": "carb",
+  "kcal": 95,
+  "p": 0.5,
+  "c": 25.1,
+  "f": 0.3,
+  "usda": {
+   "ndb": "09003",
+   "desc": "Apples, raw, with skin"
+  },
+  "vegetarian": true,
+  "vegan": true,
+  "pescatarian": true,
+  "glutenFree": true,
+  "dairyFree": true,
+  "allergens": [],
+  "defaultOn": true
+ },
+ {
+  "id": "blueberries",
+  "name": "Blueberries",
+  "serving": "1 cup (148 g)",
+  "grams": 148,
+  "kind": "carb",
+  "kcal": 84,
+  "p": 1.1,
+  "c": 21.4,
+  "f": 0.5,
+  "usda": {
+   "ndb": "09050",
+   "desc": "Blueberries, raw"
+  },
+  "vegetarian": true,
+  "vegan": true,
+  "pescatarian": true,
+  "glutenFree": true,
+  "dairyFree": true,
+  "allergens": [],
+  "defaultOn": true
+ },
+ {
+  "id": "black-beans",
+  "name": "Black beans, canned",
+  "serving": "½ cup (120 g)",
+  "grams": 120,
+  "kind": "mixed",
+  "kcal": 109,
+  "p": 7.2,
+  "c": 19.9,
+  "f": 0.3,
+  "usda": {
+   "ndb": "16316",
+   "desc": "Beans, black, mature seeds, canned, low sodium"
+  },
+  "vegetarian": true,
+  "vegan": true,
+  "pescatarian": true,
+  "glutenFree": true,
+  "dairyFree": true,
+  "allergens": [],
+  "defaultOn": false
+ },
+ {
+  "id": "hummus",
+  "name": "Hummus",
+  "serving": "¼ cup (62 g)",
+  "grams": 62,
+  "kind": "mixed",
+  "kcal": 103,
+  "p": 4.9,
+  "c": 8.9,
+  "f": 6,
+  "usda": {
+   "ndb": "16158",
+   "desc": "Hummus, commercial"
+  },
+  "vegetarian": true,
+  "vegan": true,
+  "pescatarian": true,
+  "glutenFree": true,
+  "dairyFree": true,
+  "allergens": [
+   "sesame"
+  ],
+  "defaultOn": true
+ },
+ {
+  "id": "almonds",
+  "name": "Almonds",
+  "serving": "1 oz (28 g)",
+  "grams": 28,
+  "kind": "fat",
+  "kcal": 162,
+  "p": 5.9,
+  "c": 6,
+  "f": 14,
+  "usda": {
+   "ndb": "12061",
+   "desc": "Nuts, almonds"
+  },
+  "vegetarian": true,
+  "vegan": true,
+  "pescatarian": true,
+  "glutenFree": true,
+  "dairyFree": true,
+  "allergens": [
+   "treenuts"
+  ],
+  "defaultOn": true
+ },
+ {
+  "id": "peanut-butter",
+  "name": "Peanut butter",
+  "serving": "2 Tbsp (32 g)",
+  "grams": 32,
+  "kind": "fat",
+  "kcal": 191,
+  "p": 7.1,
+  "c": 7.1,
+  "f": 16.4,
+  "usda": {
+   "ndb": "16398",
+   "desc": "Peanut butter, smooth style, without salt"
+  },
+  "vegetarian": true,
+  "vegan": true,
+  "pescatarian": true,
+  "glutenFree": true,
+  "dairyFree": true,
+  "allergens": [
+   "peanuts"
+  ],
+  "defaultOn": true
+ },
+ {
+  "id": "avocado",
+  "name": "Avocado",
+  "serving": "½ fruit (75 g)",
+  "grams": 75,
+  "kind": "fat",
+  "kcal": 120,
+  "p": 1.5,
+  "c": 6.4,
+  "f": 11,
+  "usda": {
+   "ndb": "09037",
+   "desc": "Avocados, raw, all commercial varieties"
+  },
+  "vegetarian": true,
+  "vegan": true,
+  "pescatarian": true,
+  "glutenFree": true,
+  "dairyFree": true,
+  "allergens": [],
+  "defaultOn": true
+ },
+ {
+  "id": "olive-oil",
+  "name": "Olive oil (drizzle)",
+  "serving": "1 Tbsp (13.5 g)",
+  "grams": 13.5,
+  "kind": "fat",
+  "kcal": 119,
+  "p": 0,
+  "c": 0,
+  "f": 13.5,
+  "usda": {
+   "ndb": "04053",
+   "desc": "Oil, olive, salad or cooking"
+  },
+  "vegetarian": true,
+  "vegan": true,
+  "pescatarian": true,
+  "glutenFree": true,
+  "dairyFree": true,
+  "allergens": [],
+  "defaultOn": false
+ },
+ {
+  "id": "cheddar",
+  "name": "Cheddar cheese",
+  "serving": "1 oz (28 g)",
+  "grams": 28,
+  "kind": "fat",
+  "kcal": 113,
+  "p": 6.4,
+  "c": 0.9,
+  "f": 9.3,
+  "usda": {
+   "ndb": "01009",
+   "desc": "Cheese, cheddar"
+  },
+  "vegetarian": true,
+  "vegan": false,
+  "pescatarian": true,
+  "glutenFree": true,
+  "dairyFree": false,
+  "allergens": [
+   "dairy"
+  ],
+  "defaultOn": false
+ },
+ {
+  "id": "baby-carrots",
+  "name": "Baby carrots",
+  "serving": "1 cup (128 g)",
+  "grams": 128,
+  "kind": "snack",
+  "kcal": 45,
+  "p": 0.8,
+  "c": 10.5,
+  "f": 0.2,
+  "usda": {
+   "ndb": "11960",
+   "desc": "Carrots, baby, raw"
+  },
+  "vegetarian": true,
+  "vegan": true,
+  "pescatarian": true,
+  "glutenFree": true,
+  "dairyFree": true,
+  "allergens": [],
+  "defaultOn": false,
+  "snackOnly": true
+ },
+ {
+  "id": "cucumber",
+  "name": "Cucumber slices",
+  "serving": "1 cup (104 g)",
+  "grams": 104,
+  "kind": "snack",
+  "kcal": 16,
+  "p": 0.7,
+  "c": 3.8,
+  "f": 0.1,
+  "usda": {
+   "ndb": "11205",
+   "desc": "Cucumber, with peel, raw"
+  },
+  "vegetarian": true,
+  "vegan": true,
+  "pescatarian": true,
+  "glutenFree": true,
+  "dairyFree": true,
+  "allergens": [],
+  "defaultOn": false,
+  "snackOnly": true
+ },
+ {
+  "id": "celery",
+  "name": "Celery sticks",
+  "serving": "1 cup (101 g)",
+  "grams": 101,
+  "kind": "snack",
+  "kcal": 16,
+  "p": 0.7,
+  "c": 3,
+  "f": 0.2,
+  "usda": {
+   "ndb": "11143",
+   "desc": "Celery, raw"
+  },
+  "vegetarian": true,
+  "vegan": true,
+  "pescatarian": true,
+  "glutenFree": true,
+  "dairyFree": true,
+  "allergens": [],
+  "defaultOn": false,
+  "snackOnly": true
+ },
+ {
+  "id": "grapes",
+  "name": "Grapes",
+  "serving": "1 cup (151 g)",
+  "grams": 151,
+  "kind": "snack",
+  "kcal": 104,
+  "p": 1.1,
+  "c": 27.3,
+  "f": 0.2,
+  "usda": {
+   "ndb": "09132",
+   "desc": "Grapes, red or green (European type, such as Thompson seedless), raw"
+  },
+  "vegetarian": true,
+  "vegan": true,
+  "pescatarian": true,
+  "glutenFree": true,
+  "dairyFree": true,
+  "allergens": [],
+  "defaultOn": false,
+  "snackOnly": true
+ },
+ {
+  "id": "strawberries",
+  "name": "Strawberries",
+  "serving": "1 cup (152 g)",
+  "grams": 152,
+  "kind": "snack",
+  "kcal": 49,
+  "p": 1,
+  "c": 11.7,
+  "f": 0.5,
+  "usda": {
+   "ndb": "09316",
+   "desc": "Strawberries, raw"
+  },
+  "vegetarian": true,
+  "vegan": true,
+  "pescatarian": true,
+  "glutenFree": true,
+  "dairyFree": true,
+  "allergens": [],
+  "defaultOn": false,
+  "snackOnly": true
+ },
+ {
+  "id": "orange",
+  "name": "Orange",
+  "serving": "1 medium (140 g)",
+  "grams": 140,
+  "kind": "snack",
+  "kcal": 69,
+  "p": 1.3,
+  "c": 17.6,
+  "f": 0.2,
+  "usda": {
+   "ndb": "09202",
+   "desc": "Oranges, raw, navels"
+  },
+  "vegetarian": true,
+  "vegan": true,
+  "pescatarian": true,
+  "glutenFree": true,
+  "dairyFree": true,
+  "allergens": [],
+  "defaultOn": false,
+  "snackOnly": true
+ },
+ {
+  "id": "pear",
+  "name": "Pear",
+  "serving": "1 medium (178 g)",
+  "grams": 178,
+  "kind": "snack",
+  "kcal": 101,
+  "p": 0.6,
+  "c": 27.1,
+  "f": 0.2,
+  "usda": {
+   "ndb": "09252",
+   "desc": "Pears, raw"
+  },
+  "vegetarian": true,
+  "vegan": true,
+  "pescatarian": true,
+  "glutenFree": true,
+  "dairyFree": true,
+  "allergens": [],
+  "defaultOn": false,
+  "snackOnly": true
+ },
+ {
+  "id": "popcorn",
+  "name": "Air-popped popcorn",
+  "serving": "3 cups (24 g)",
+  "grams": 24,
+  "kind": "snack",
+  "kcal": 93,
+  "p": 3.1,
+  "c": 18.7,
+  "f": 1.1,
+  "usda": {
+   "ndb": "19034",
+   "desc": "Snacks, popcorn, air-popped"
+  },
+  "vegetarian": true,
+  "vegan": true,
+  "pescatarian": true,
+  "glutenFree": true,
+  "dairyFree": true,
+  "allergens": [],
+  "defaultOn": false,
+  "snackOnly": true
+ },
+ {
+  "id": "rice-cakes",
+  "name": "Brown rice cakes",
+  "serving": "2 cakes (18 g)",
+  "grams": 18,
+  "kind": "snack",
+  "kcal": 70,
+  "p": 1.5,
+  "c": 14.7,
+  "f": 0.5,
+  "usda": {
+   "ndb": "19816",
+   "desc": "Snacks, rice cakes, brown rice, plain, unsalted"
+  },
+  "vegetarian": true,
+  "vegan": true,
+  "pescatarian": true,
+  "glutenFree": true,
+  "dairyFree": true,
+  "allergens": [],
+  "defaultOn": false,
+  "snackOnly": true
+ },
+ {
+  "id": "wheat-crackers",
+  "name": "Whole-wheat crackers",
+  "serving": "1 oz (28 g)",
+  "grams": 28,
+  "kind": "snack",
+  "kcal": 120,
+  "p": 3,
+  "c": 19.5,
+  "f": 4,
+  "usda": {
+   "ndb": "18235",
+   "desc": "Crackers, whole-wheat"
+  },
+  "vegetarian": true,
+  "vegan": true,
+  "pescatarian": true,
+  "glutenFree": false,
+  "dairyFree": true,
+  "allergens": [
+   "gluten"
+  ],
+  "defaultOn": false,
+  "snackOnly": true
+ }
+]
